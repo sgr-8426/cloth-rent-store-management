@@ -1,4 +1,5 @@
-﻿using Wpf.Ui.Controls;
+using ClothRentingStore.UI.ViewModels;
+using Wpf.Ui.Controls;
 
 namespace ClothRentingStore.UI;
 
@@ -7,8 +8,13 @@ namespace ClothRentingStore.UI;
 /// </summary>
 public partial class MainWindow : FluentWindow
 {
-    public MainWindow()
+    public MainViewModel ViewModel { get; }
+
+    public MainWindow(MainViewModel viewModel)
     {
+        ViewModel = viewModel ?? throw new ArgumentNullException(nameof(viewModel));
+        DataContext = ViewModel;
+
         InitializeComponent();
     }
 }
