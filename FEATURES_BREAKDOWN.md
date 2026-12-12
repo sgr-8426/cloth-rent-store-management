@@ -8,7 +8,7 @@
 ---
 
 ## Progress Overview
-- [ ] **Phase 0: Foundation & Core Infrastructure** (2/6 Complete)
+- [ ] **Phase 0: Foundation & Core Infrastructure** (3/6 Complete)
 - [ ] **Phase 1: Garment & Inventory Management** (0/8 Complete)
 - [ ] **Phase 2: Customer & Sizing Management** (0/6 Complete)
 - [ ] **Phase 3: Booking, Reservation & Availability Calendar** (0/7 Complete)
@@ -31,7 +31,7 @@
   - `ClothRentingStore.Services` (Domain logic, Printing, Barcodes, PDF generation)
   - `ClothRentingStore.UI` (WPF Application with WPF-UI)
 - [x] **Task 0.1.2:** Configure Dependency Injection (`Microsoft.Extensions.DependencyInjection`) in `App.xaml.cs`.
-- [ ] **Task 0.1.3:** Setup global exception handling and file logging (`Serilog`).
+- [x] **Task 0.1.3:** Setup global exception handling and file logging (`Serilog`).
 
 ### 0.2 Database & Local Persistence
 - [ ] **Task 0.2.1:** Setup SQLite DbContext with EF Core 9, WAL mode (Write-Ahead Logging) for fast read/write.
